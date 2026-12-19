@@ -31,6 +31,12 @@ images {
 images {
   image: "/assets/backgrounds/level_1_mountain_640.png"
 }
+images {
+  image: "/assets/backgrounds/level_1/grass.png"
+}
+images {
+  image: "/assets/backgrounds/level_1/grass_2.png"
+}
 animations {
   id: "level_1"
   images {

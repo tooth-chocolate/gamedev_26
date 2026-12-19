@@ -1,0 +1,13 @@
+images {
+  image: "/assets/backgrounds/level_3_stalag_fore.png"
+}
+images {
+  image: "/assets/backgrounds/level_3.png"
+}
+images {
+  image: "/assets/backgrounds/level_3_mid.png"
+}
+images {
+  image: "/assets/backgrounds/level_3_stalag_above.png"
+}
+extrude_borders: 2

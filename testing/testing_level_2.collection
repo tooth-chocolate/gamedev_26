@@ -1,12 +1,4 @@
-name: "testing_level_2"
-instances {
-  id: "completion"
-  prototype: "/game_objects/completion_objects/completion_lv1.go"
-  position {
-    x: 240.0
-    y: 78.0
-  }
-}
+name: "testing_level_0"
 instances {
   id: "game_controller"
   prototype: "/game_objects/game_controller.go"
@@ -85,33 +77,297 @@ embedded_instances {
   "orthographic_mode: ORTHO_MODE_AUTO_FIT\\n"
   "\"\n"
   "}\n"
-  "embedded_components {\n"
-  "  id: \"filter\"\n"
-  "  type: \"sprite\"\n"
-  "  data: \"default_animation: \\\"test_filter\\\"\\n"
-  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
-  "textures {\\n"
-  "  sampler: \\\"texture_sampler\\\"\\n"
-  "  texture: \\\"/assets/filters/filters.atlas\\\"\\n"
-  "}\\n"
-  "\"\n"
-  "}\n"
-  "embedded_components {\n"
-  "  id: \"background\"\n"
-  "  type: \"sprite\"\n"
-  "  data: \"default_animation: \\\"level_3\\\"\\n"
-  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
-  "textures {\\n"
-  "  sampler: \\\"texture_sampler\\\"\\n"
-  "  texture: \\\"/assets/backgrounds/backgrounds.atlas\\\"\\n"
-  "}\\n"
-  "\"\n"
-  "  position {\n"
-  "    z: -10.1\n"
-  "  }\n"
-  "}\n"
   ""
   position {
     z: 10.0
+  }
+}
+embedded_instances {
+  id: "stalag"
+  children: "stalag_1"
+  children: "stalag_2"
+  data: ""
+}
+embedded_instances {
+  id: "stalag_1"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.1\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_stalag_fore\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 640.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 320.0
+    y: 318.0
+    z: 1.0
+  }
+}
+embedded_instances {
+  id: "stalag_2"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.1\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_stalag_fore\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 640.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "offset: 0.23\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 960.0
+    y: 180.0
+    z: 1.0
+  }
+}
+embedded_instances {
+  id: "background"
+  children: "cave"
+  data: ""
+}
+embedded_instances {
+  id: "cave"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"1.0\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"false\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 640.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "size_mode: SIZE_MODE_MANUAL\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 320.0
+    y: 180.0
+    z: -6.0
+  }
+}
+embedded_instances {
+  id: "mid"
+  children: "mid_1"
+  data: ""
+  position {
+    x: 320.0
+  }
+}
+embedded_instances {
+  id: "mid_1"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.7\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"false\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_mid\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 640.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 320.0
+    y: 180.0
+    z: -6.0
+  }
+}
+embedded_instances {
+  id: "stalag_above"
+  children: "stalag_"
+  children: "stalag_3"
+  data: ""
+  position {
+    z: -4.0
+  }
+}
+embedded_instances {
+  id: "stalag_"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.3\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_stalag_above\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 1280.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 320.0
+    y: 180.0
+    z: 1.0
+  }
+}
+embedded_instances {
+  id: "stalag_3"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.3\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_stalag_above\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 1280.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "offset: 0.23\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 960.0
+    y: 180.0
+    z: 1.0
   }
 }

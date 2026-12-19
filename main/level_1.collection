@@ -381,12 +381,12 @@ embedded_instances {
   "  component: \"/scripts/parallax.script\"\n"
   "  properties {\n"
   "    id: \"x_speed\"\n"
-  "    value: \"0.1\"\n"
+  "    value: \"0.0\"\n"
   "    type: PROPERTY_TYPE_NUMBER\n"
   "  }\n"
   "  properties {\n"
   "    id: \"infinite_scroll\"\n"
-  "    value: \"true\"\n"
+  "    value: \"false\"\n"
   "    type: PROPERTY_TYPE_BOOLEAN\n"
   "  }\n"
   "  properties {\n"
@@ -398,7 +398,7 @@ embedded_instances {
   "embedded_components {\n"
   "  id: \"layer_f\"\n"
   "  type: \"sprite\"\n"
-  "  data: \"default_animation: \\\"level_1_grass_640\\\"\\n"
+  "  data: \"default_animation: \\\"grass\\\"\\n"
   "material: \\\"/builtins/materials/sprite.material\\\"\\n"
   "size {\\n"
   "  x: 640.0\\n"
@@ -409,11 +409,15 @@ embedded_instances {
   "  texture: \\\"/assets/backgrounds/backgrounds.atlas\\\"\\n"
   "}\\n"
   "\"\n"
+  "  position {\n"
+  "    x: -160.0\n"
+  "    y: -147.0\n"
+  "  }\n"
   "}\n"
   ""
   position {
     x: 320.0
-    y: 180.0
+    y: 179.0
     z: 1.0
   }
 }
@@ -424,12 +428,12 @@ embedded_instances {
   "  component: \"/scripts/parallax.script\"\n"
   "  properties {\n"
   "    id: \"x_speed\"\n"
-  "    value: \"0.1\"\n"
+  "    value: \"0.0\"\n"
   "    type: PROPERTY_TYPE_NUMBER\n"
   "  }\n"
   "  properties {\n"
   "    id: \"infinite_scroll\"\n"
-  "    value: \"true\"\n"
+  "    value: \"false\"\n"
   "    type: PROPERTY_TYPE_BOOLEAN\n"
   "  }\n"
   "  properties {\n"
@@ -441,7 +445,7 @@ embedded_instances {
   "embedded_components {\n"
   "  id: \"layer_f\"\n"
   "  type: \"sprite\"\n"
-  "  data: \"default_animation: \\\"level_1_grass_640\\\"\\n"
+  "  data: \"default_animation: \\\"grass_2\\\"\\n"
   "material: \\\"/builtins/materials/sprite.material\\\"\\n"
   "size {\\n"
   "  x: 640.0\\n"
@@ -456,8 +460,8 @@ embedded_instances {
   "}\n"
   ""
   position {
-    x: 960.0
-    y: 180.0
+    x: 399.0
+    y: 111.0
     z: 1.0
   }
 }

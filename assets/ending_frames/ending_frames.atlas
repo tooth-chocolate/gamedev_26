@@ -31,4 +31,7 @@ images {
 images {
   image: "/assets/ending_frames/frame_4_alt_scaled.png"
 }
+images {
+  image: "/assets/ending_frames/frame_4_true_2k.png"
+}
 extrude_borders: 2

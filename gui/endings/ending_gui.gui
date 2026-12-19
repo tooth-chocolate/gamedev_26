@@ -122,7 +122,7 @@ nodes {
     y: 360.0
   }
   type: TYPE_BOX
-  texture: "ending_frames/frame_4_true_scaled"
+  texture: "ending_frames/frame_4_true_2k"
   id: "frame_4_normal"
   inherit_alpha: true
   enabled: false

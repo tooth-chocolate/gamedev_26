@@ -4,7 +4,8 @@
 -- in any script using the functions.
 local L = {}
 
-L.collection =  "main"
+local col = sys.get_config("bootstrap.main_collection")
+L.collection = col:match("([^/]+)%.collectionc?$")
 
 L.testing_levels = {
 	"testing_level_0",
@@ -46,7 +47,9 @@ L.levels = {
 
 L.boundaries = {
 	[1] = {left = 0, right = 1920, bottom = 0, top = 1700},
+	--[1] = {left = -250, right = 3900, bottom = -680, top = 1550},
 	[2] = {left = 0, right = 6160, bottom = -140, top = 1600},
+	--[3] = {left = 0, right = 1920, bottom = 0, top = 1700},
 	[3] = {left = -250, right = 3900, bottom = -680, top = 1550},
 	[4] = {left = -250, right = 6500, bottom = -300, top = 4200},
 	[5] = {left = -250, right = 1900, bottom = -100, top = 5000},

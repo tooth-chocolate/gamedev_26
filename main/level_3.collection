@@ -98,7 +98,7 @@ embedded_instances {
   "embedded_components {\n"
   "  id: \"filter\"\n"
   "  type: \"sprite\"\n"
-  "  data: \"default_animation: \\\"test_filter\\\"\\n"
+  "  data: \"default_animation: \\\"no_filter\\\"\\n"
   "material: \\\"/builtins/materials/sprite.material\\\"\\n"
   "size {\\n"
   "  x: 640.0\\n"
@@ -114,5 +114,98 @@ embedded_instances {
   ""
   position {
     z: 10.0
+  }
+}
+embedded_instances {
+  id: "stalag"
+  children: "stalag_1"
+  children: "stalag_2"
+  data: ""
+}
+embedded_instances {
+  id: "stalag_1"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.1\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"false\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_stalag_fore\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 640.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 320.0
+    y: 180.0
+    z: 1.0
+  }
+}
+embedded_instances {
+  id: "stalag_2"
+  data: "components {\n"
+  "  id: \"parallax\"\n"
+  "  component: \"/scripts/parallax.script\"\n"
+  "  properties {\n"
+  "    id: \"x_speed\"\n"
+  "    value: \"0.1\"\n"
+  "    type: PROPERTY_TYPE_NUMBER\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"infinite_scroll\"\n"
+  "    value: \"true\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "  properties {\n"
+  "    id: \"static_y\"\n"
+  "    value: \"false\"\n"
+  "    type: PROPERTY_TYPE_BOOLEAN\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"layer_f\"\n"
+  "  type: \"sprite\"\n"
+  "  data: \"default_animation: \\\"level_3_stalag_fore\\\"\\n"
+  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
+  "size {\\n"
+  "  x: 640.0\\n"
+  "  y: 360.0\\n"
+  "}\\n"
+  "offset: 0.23\\n"
+  "textures {\\n"
+  "  sampler: \\\"texture_sampler\\\"\\n"
+  "  texture: \\\"/assets/backgrounds/level_3.atlas\\\"\\n"
+  "}\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 960.0
+    y: 180.0
+    z: 1.0
   }
 }
